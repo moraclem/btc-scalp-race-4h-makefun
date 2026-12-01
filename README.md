@@ -1,6 +1,8 @@
 # BTC scalp race — DP dev schedule + causal race scalper
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/moraclem/btc-scalp-race-4h-makefun/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/moraclem/btc-scalp-race-4h-makefun/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
 
 Entry for the [BTC scalp race on 1-minute bars](https://make.fun/bounty/btc-race-4h-20261201-1000)
 (`btc-race-4h-20261201-1000`): a bot trading Coinbase Wrapped BTC (cbBTC) against
